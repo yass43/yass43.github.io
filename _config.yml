@@ -15,8 +15,8 @@ name                     : &name "Yassine Maziane"
 description              : &description "Ph.D. researcher at KAUST working on optimization methods for machine learning, distributed training, and federated learning."
 url                      : "https://yass43.github.io"
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "/MyPage"
-repository               : "yass43/MyPage"
+baseurl: ""
+repository: "yass43/yass43.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
