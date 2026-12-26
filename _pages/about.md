@@ -42,6 +42,11 @@ Optimization for Machine Learning · Large-Scale and Distributed Learning · Fed
     <span class="publication-venue"><a href="https://opt-ml.org/">NeurIPS 2026 OPT-ML Workshop</a> · Under Review</span>
     <strong>VENUS: Decoupling the Samples in MARS</strong>
     <span><em>Author list withheld during peer review</em></span>
+    <a href="https://opt-ml.org/papers/2026/paper184.pdf" aria-label="VENUS paper (PDF)">PDF</a>
+  </li>
+  <li>
+    <span class="publication-venue">Manuscript in Preparation</span>
+    <strong>Multigrid Optimization in the Quantization Domain</strong>
   </li>
   <li>
     <span class="publication-venue">Under Review</span>
@@ -53,6 +58,11 @@ Optimization for Machine Learning · Large-Scale and Distributed Learning · Fed
     <span class="publication-venue">Under Review</span>
     <strong>Compressed Federated Second-Order Methods for Nonconvex Optimization</strong>
     <span><em>Author list withheld during peer review</em></span>
+  </li>
+  <li>
+    <span class="publication-venue">Manuscript</span>
+    <strong>TSGD: The Sister of SGD</strong>
+    <span><em>Yassine Maziane</em> and <a href="https://richtarik.org/">Peter Richtárik</a></span>
   </li>
 </ol>
 
