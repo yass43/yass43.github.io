@@ -45,6 +45,7 @@ Optimization for Machine Learning · Large-Scale and Distributed Learning · Fed
     <a href="https://opt-ml.org/papers/2026/paper184.pdf" aria-label="VENUS paper (PDF)">PDF</a>
   </li>
   <li>
+    <span class="publication-venue">Under Review</span>
     <strong>Multi-Level Quantized Gradient Descent: From Quadratic to Near-Linear Bit Work</strong>
     <span><em>Author list withheld for now</em></span>
   </li>
