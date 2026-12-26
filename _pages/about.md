@@ -12,7 +12,7 @@ redirect_from:
 
 I am interested in designing optimization algorithms that account for the geometry of modern learning models and the computational and communication constraints of training at scale.
 
-<p class="profile-links"><a href="mailto:YassineMaziane7@gmail.com">Email</a> · <a href="#" class="placeholder-link" aria-disabled="true" title="Link coming soon" onclick="return false;">Google Scholar</a> · <a href="https://github.com/yass43">GitHub</a></p>
+<p class="profile-links"><a href="mailto:YassineMaziane7@gmail.com">Email</a> · <a href="https://scholar.google.com/citations?user=wjLrQN8AAAAJ&amp;hl=fr&amp;oi=sra">Google Scholar</a> · <a href="https://github.com/yass43">GitHub</a></p>
 
 ## News
 
