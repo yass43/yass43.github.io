@@ -10,26 +10,25 @@ author_profile: false
   <li>
     <span class="publication-venue">NeurIPS 2026 Main Track · <a href="https://collaborative-open-decentralized-fomo.github.io/">NeurIPS CODEC-FM Workshop</a></span>
     <strong>LOSCAR-SGD: Local SGD with Communication–Computation Overlap and Delay-Corrected Sparse Model Averaging</strong>
-    <span><em>Yassine Maziane</em>, A. Mahran, A. Maranjyan, and <a href="https://richtarik.org/">P. Richtárik</a></span>
+    <span><em>Yassine Maziane</em>, A. Mahran, A. Maranjyan, and P. Richtárik</span>
     <p>LOSCAR-SGD lets workers continue local SGD while exchanging a sparse subset of model parameters. A delay correction incorporates incoming averages without losing progress made during the exchange. We show how overlap, sparsity, and differences in worker speed affect convergence.</p>
     <a href="https://arxiv.org/abs/2605.20866">arXiv</a> · <a href="https://doi.org/10.48550/arXiv.2605.20866">DOI</a>
   </li>
   <li>
     <span class="publication-venue"><a href="https://opt-ml.org/">NeurIPS 2026 OPT-ML Workshop</a> · Under Review</span>
     <strong>VENUS: Decoupling the Samples in MARS</strong>
-    <span><em>Author list withheld during peer review</em></span>
+    <span>Igor Sokolov, <em>Yassine Maziane</em>, Yury Demidovich, Egor Shulgin, and Peter Richtárik</span>
     <p>Writing unclipped MARS as a mixture of momentum SGD and momentum variance reduction suggests untying their samples. VENUS gives each component its own minibatch and converges in non-Euclidean geometries. In GPT-2 pretraining at batch size 32, it lowered mean validation loss by 0.0108 versus MARS at a matched gradient budget.</p>
     <a href="https://opt-ml.org/papers/2026/paper184.pdf" aria-label="VENUS paper (PDF)">PDF</a>
   </li>
   <li>
-    <span class="publication-venue">Manuscript in Preparation</span>
-    <strong>Multigrid Optimization in the Quantization Domain</strong>
-    <p>We develop a multigrid optimization method that alternates low-precision computation with high-precision refinement. We analyze convergence and the trade-offs between quantization precision, computational cost, and optimization accuracy.</p>
+    <strong>Multi-Level Quantized Gradient Descent: From Quadratic to Near-Linear Bit Work</strong>
+    <span><em>Author list withheld for now</em></span>
   </li>
   <li>
     <span class="publication-venue">Under Review</span>
     <strong>Drop-Muon: Update Less, Converge Faster</strong>
-    <span>K. Gruntkowska, <em>Yassine Maziane</em>, Z. Qu, and <a href="https://richtarik.org/">P. Richtárik</a></span>
+    <span>K. Gruntkowska, <em>Yassine Maziane</em>, Z. Qu, and P. Richtárik</span>
     <p>Drop-Muon updates a random subset of layers in layer-specific non-Euclidean geometries. We use layer smoothness to prove when selective updates reduce the compute required for convergence. In LLM pretraining on FineWeb, it achieved lower loss than Muon at equal training time on GPT models up to 405M parameters.</p>
     <a href="https://arxiv.org/abs/2510.02239">arXiv</a> · <a href="https://doi.org/10.48550/arXiv.2510.02239">DOI</a>
   </li>
@@ -40,9 +39,9 @@ author_profile: false
     <p>Our compressed federated trust-region methods strengthen prior first-order guarantees to second-order stationarity, with explicit bounds on gradient and Hessian samples per client in the stochastic setting.</p>
   </li>
   <li>
-    <span class="publication-venue">Manuscript</span>
+    <span class="publication-venue">Manuscript in Preparation</span>
     <strong>TSGD: The Sister of SGD</strong>
-    <span><em>Yassine Maziane</em> and <a href="https://richtarik.org/">Peter Richtárik</a></span>
+    <span><em>Yassine Maziane</em> and Peter Richtárik</span>
     <p>Transported SGD tracks changes in the gradient, a basic operation in modern stochastic optimizers. We show when shared noise cancels, why initialization error persists, and how transport errors accumulate.</p>
   </li>
 </ol>

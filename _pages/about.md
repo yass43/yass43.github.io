@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-<p class="intro">I am a Ph.D. student in Computer Science at KAUST, working in the OptML Lab with <a href="https://richtarik.org/">Prof. Peter Richtárik</a>. My research is broadly in optimization for machine learning, particularly large-scale, distributed, and federated learning.</p>
+<p class="intro">I am a Ph.D. student in Computer Science at KAUST, working in the OptML Lab with Prof. Peter Richtárik. My research is broadly in optimization for machine learning, particularly large-scale, distributed, and federated learning.</p>
 
 I am interested in designing optimization algorithms that account for the geometry of modern learning models and the computational and communication constraints of training at scale.
 
@@ -35,23 +35,23 @@ Optimization for Machine Learning · Large-Scale and Distributed Learning · Fed
   <li>
     <span class="publication-venue">NeurIPS 2026 Main Track · <a href="https://collaborative-open-decentralized-fomo.github.io/">NeurIPS CODEC-FM Workshop</a></span>
     <strong>LOSCAR-SGD: Local SGD with Communication–Computation Overlap and Delay-Corrected Sparse Model Averaging</strong>
-    <span><em>Yassine Maziane</em>, A. Mahran, A. Maranjyan, and <a href="https://richtarik.org/">P. Richtárik</a></span>
+    <span><em>Yassine Maziane</em>, A. Mahran, A. Maranjyan, and P. Richtárik</span>
     <a href="https://arxiv.org/abs/2605.20866">arXiv</a>
   </li>
   <li>
     <span class="publication-venue"><a href="https://opt-ml.org/">NeurIPS 2026 OPT-ML Workshop</a> · Under Review</span>
     <strong>VENUS: Decoupling the Samples in MARS</strong>
-    <span><em>Author list withheld during peer review</em></span>
+    <span>Igor Sokolov, <em>Yassine Maziane</em>, Yury Demidovich, Egor Shulgin, and Peter Richtárik</span>
     <a href="https://opt-ml.org/papers/2026/paper184.pdf" aria-label="VENUS paper (PDF)">PDF</a>
   </li>
   <li>
-    <span class="publication-venue">Manuscript in Preparation</span>
-    <strong>Multigrid Optimization in the Quantization Domain</strong>
+    <strong>Multi-Level Quantized Gradient Descent: From Quadratic to Near-Linear Bit Work</strong>
+    <span><em>Author list withheld for now</em></span>
   </li>
   <li>
     <span class="publication-venue">Under Review</span>
     <strong>Drop-Muon: Update Less, Converge Faster</strong>
-    <span>K. Gruntkowska, <em>Yassine Maziane</em>, Z. Qu, and <a href="https://richtarik.org/">P. Richtárik</a></span>
+    <span>K. Gruntkowska, <em>Yassine Maziane</em>, Z. Qu, and P. Richtárik</span>
     <a href="https://arxiv.org/abs/2510.02239">arXiv</a>
   </li>
   <li>
@@ -60,9 +60,9 @@ Optimization for Machine Learning · Large-Scale and Distributed Learning · Fed
     <span><em>Author list withheld during peer review</em></span>
   </li>
   <li>
-    <span class="publication-venue">Manuscript</span>
+    <span class="publication-venue">Manuscript in Preparation</span>
     <strong>TSGD: The Sister of SGD</strong>
-    <span><em>Yassine Maziane</em> and <a href="https://richtarik.org/">Peter Richtárik</a></span>
+    <span><em>Yassine Maziane</em> and Peter Richtárik</span>
   </li>
 </ol>
 
@@ -94,7 +94,7 @@ Optimization for Machine Learning · Large-Scale and Distributed Learning · Fed
 <div class="plain-entry">
   <strong>King Abdullah University of Science and Technology (KAUST)</strong>
   <em>Ph.D. in Computer Science, 2025–Present</em>
-  <p>OptML Lab. Supervised by <a href="https://richtarik.org/">Prof. Peter Richtárik</a>.</p>
+  <p>OptML Lab. Supervised by Prof. Peter Richtárik.</p>
 </div>
 
 <div class="plain-entry">
